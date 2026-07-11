@@ -1,0 +1,8 @@
+discord.py[voice] @ https://github.com/Rapptz/discord.py/archive/refs/heads/master.zip
+discord-ext-voice-recv[extras_speech] @ https://github.com/imayhaveborkedit/discord-ext-voice-recv/archive/refs/heads/main.zip
+davey==0.1.6
+SpeechRecognition==3.17.0
+python-dotenv==1.0.1
+vosk==0.3.45
+openai>=1.0.0
+gtts>=2.5.0
